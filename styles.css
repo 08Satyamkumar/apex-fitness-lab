@@ -98,7 +98,7 @@ body {
 .section__header {
   margin-bottom: 1rem;
   font-family: var(--font-heading);
-  font-size: clamp(1.8rem, 6vw, 3rem);
+  font-size: clamp(1.5rem, 5vw, 3rem);
   font-weight: 800;
   text-align: center;
   color: var(--text-white);
@@ -694,7 +694,7 @@ nav {
 
 .bmi__content h2 {
   font-family: var(--font-heading);
-  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  font-size: clamp(1.5rem, 5vw, 2.8rem);
   text-transform: uppercase;
   margin-bottom: 1rem;
 }
@@ -1127,18 +1127,18 @@ footer {
   }
 
   .section__container {
-    padding: 4rem 1.25rem;
+    padding: 3.5rem 1rem;
   }
 
   .price__card {
-    padding: 2.2rem 1.75rem;
+    padding: 2rem 1.5rem;
   }
 
   nav {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    padding: 1.5rem 1.25rem;
+    padding: 1.5rem 1rem;
   }
   
   nav > .btn {
@@ -1177,7 +1177,7 @@ footer {
     flex-direction: column;
     align-items: flex-start;
     justify-content: flex-start;
-    padding: 8rem 2.5rem 2.5rem 2.5rem;
+    padding: 8rem 2rem 2rem 2rem;
     gap: 2rem;
     transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     z-index: 1000;
@@ -1197,7 +1197,7 @@ footer {
   }
 
   .header__content h1 {
-    font-size: clamp(2.2rem, 8vw, 3.8rem);
+    font-size: clamp(2rem, 8vw, 3.8rem);
     line-height: 1.15;
   }
   
@@ -1205,46 +1205,80 @@ footer {
     padding-bottom: 4px;
   }
 
+  .header__image img {
+    max-width: 100%;
+  }
+
   .explore__header {
     flex-direction: column;
     align-items: center;
     text-align: center;
   }
+
   .explore__header .section__header {
     text-align: center;
   }
+
+  .explore__grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
   .schedule-grid {
     grid-template-columns: 1fr;
   }
+
+  .class__container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .class__image {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  .class__image img {
+    height: 260px;
+    width: 100%;
+    transform: none !important;
+  }
+
+  .join__image {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .join__image img {
+    max-width: 100%;
+    height: auto;
+    max-height: 320px;
+  }
+
+  .bmi__container {
+    grid-template-columns: 1fr;
+    padding: 2.5rem 1.25rem;
+    gap: 2.5rem;
+    border-radius: 16px;
+  }
+
   .price__grid {
     grid-template-columns: 1fr;
     max-width: 450px;
     margin-left: auto;
     margin-right: auto;
+    gap: 1.5rem;
   }
+
   .footer__container {
     grid-template-columns: 1fr;
+    gap: 2.5rem;
   }
 }
 
 @media (max-width: 480px) {
   .header__content h1 {
-    font-size: clamp(1.8rem, 8vw, 2.6rem);
-  }
-  .explore__grid {
-    grid-template-columns: 1fr;
-  }
-  .class__image {
-    grid-template-columns: 1fr;
-  }
-  .class__image img {
-    height: 280px;
-  }
-  .class__image .class__img-1, .class__image .class__img-2 {
-    transform: none;
-  }
-  .class__image:hover .class__img-1, .class__image:hover .class__img-2 {
-    transform: none;
+    font-size: clamp(1.6rem, 8vw, 2.4rem);
   }
   .bmi__form {
     grid-template-columns: 1fr;
