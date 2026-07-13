@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>APEX FIT LAB | Premium Athletic Fitness & Conditioning</title>
+  </head>
+  <body>
+    <!-- Background glowing decorative orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <!-- Navigation -->
+    <nav>
+      <div class="nav__logo">
+        <a href="#"><img src="assets/logo.png" alt="APEX FIT LAB" /></a>
+      </div>
+      <ul class="nav__links">
+        <li class="link"><a href="#">Home</a></li>
+        <li class="link"><a href="#programs">Programs</a></li>
+        <li class="link"><a href="#schedule">Schedule</a></li>
+        <li class="link"><a href="#bmi">BMI Calculator</a></li>
+        <li class="link"><a href="#pricing">Pricing</a></li>
+      </ul>
+      <button class="btn btn-outline" onclick="scrollToElement('#pricing')">Join Lab</button>
+    </nav>
+
+    <!-- Header / Hero -->
+    <header class="section__container header__container">
+      <div class="header__content">
+        <h4>ELITE STRENGTH & ATHLETIC PERFORMANCE</h4>
+        <h1>UNLEASH YOUR <span>PEAK LIMITS</span></h1>
+        <p>
+          APEX Fit Lab is the ultimate destination for elite personal training, metabolic conditioning, and biomechanical optimization. Train with world-class coaches and state-of-the-art diagnostic equipment to achieve your peak human capability.
+        </p>
+        <div class="header__actions">
+          <button class="btn" onclick="scrollToElement('#pricing')">Join Lab Now <i class="ri-arrow-right-line"></i></button>
+          <button class="btn btn-outline" onclick="scrollToElement('#programs')">Explore Programs</button>
+        </div>
+      </div>
+      <div class="header__image">
+        <img src="assets/header.png" alt="APEX Athlete" />
+      </div>
+    </header>
+
+    <!-- Explore Programs -->
+    <section id="programs" class="section__container explore__container">
+      <div class="explore__header">
+        <h2 class="section__header">EXPLORE OUR <span>METHODOLOGY</span></h2>
+        <p class="section__subheader">
+          Our specialized athletic protocols are backed by sports science and designed to produce measurable, high-performance results.
+        </p>
+      </div>
+      <div class="explore__grid">
+        <div class="explore__card">
+          <span><i class="ri-boxing-fill"></i></span>
+          <h4>Hypertrophy & Power</h4>
+          <p>
+            Increase lean muscle density and absolute power output through periodized structural resistance protocols.
+          </p>
+          <a href="#pricing">Join Now <i class="ri-arrow-right-line"></i></a>
+        </div>
+        <div class="explore__card">
+          <span><i class="ri-heart-pulse-fill"></i></span>
+          <h4>Functional Athleticism</h4>
+          <p>
+            Develop agile, resilient movement patterns, core stability, and joint durability for peak performance.
+          </p>
+          <a href="#pricing">Join Now <i class="ri-arrow-right-line"></i></a>
+        </div>
+        <div class="explore__card">
+          <span><i class="ri-run-line"></i></span>
+          <h4>Metabolic Conditioning</h4>
+          <p>
+            Optimize aerobic capacity and shred fat utilizing high-intensity metabolic intervals (HIIT).
+          </p>
+          <a href="#pricing">Join Now <i class="ri-arrow-right-line"></i></a>
+        </div>
+        <div class="explore__card">
+          <span><i class="ri-shopping-basket-fill"></i></span>
+          <h4>Biomechanics & Mass</h4>
+          <p>
+            Correct posture, mobility, and build structural muscle under strict athletic coaching guidance.
+          </p>
+          <a href="#pricing">Join Now <i class="ri-arrow-right-line"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Class Scheduler Section -->
+    <section id="schedule" class="section__container">
+      <h2 class="section__header">WEEKLY SESSION <span>SCHEDULE</span></h2>
+      <p class="section__subheader">
+        Filter classes by days to find and book your elite training sessions. Track your slots in real-time.
+      </p>
+      <div class="schedule-tabs">
+        <button class="tab-btn active" onclick="filterSchedule('mon', this)">MON</button>
+        <button class="tab-btn" onclick="filterSchedule('tue', this)">TUE</button>
+        <button class="tab-btn" onclick="filterSchedule('wed', this)">WED</button>
+        <button class="tab-btn" onclick="filterSchedule('thu', this)">THU</button>
+        <button class="tab-btn" onclick="filterSchedule('fri', this)">FRI</button>
+        <button class="tab-btn" onclick="filterSchedule('sat', this)">SAT</button>
+        <button class="tab-btn" onclick="filterSchedule('sun', this)">SUN</button>
+      </div>
+      <div class="schedule-grid" id="scheduleGrid">
+        <!-- Dynamic Schedule Cards will be injected by JavaScript -->
+      </div>
+    </section>
+
+    <!-- Class Highlights -->
+    <section class="section__container class__container">
+      <div class="class__image">
+        <img src="assets/class-1.jpg" alt="Strength Lab" class="class__img-1" />
+        <img src="assets/class-2.jpg" alt="Cardio Lab" class="class__img-2" />
+      </div>
+      <div class="class__content">
+        <h2 class="section__header">THE ELITE ATHLETIC <span>STANDARDS</span></h2>
+        <p>
+          Led by our team of certified sports scientists and Olympic coaches, each session is calculated down to your exact heart-rate zones and recovery metrics. No plate is wasted, no limit is unchallenged.
+        </p>
+        <button class="btn" onclick="scrollToElement('#pricing')">Book A Diagnostic Fit-Test</button>
+      </div>
+    </section>
+
+    <!-- Why Join Us -->
+    <section class="section__container join__container">
+      <h2 class="section__header">WHY CHOOSE <span>APEX</span> ?</h2>
+      <p class="section__subheader">
+        We offer more than just a training floor. We provide a biomechanical diagnostic environment.
+      </p>
+      <div class="join__image">
+        <img src="assets/join.jpg" alt="APEX Training Ground" />
+        <div class="join__grid">
+          <div class="join__card">
+            <span><i class="ri-user-star-fill"></i></span>
+            <div class="join__card__content">
+              <h4>Elite Sports Science Coaches</h4>
+              <p>All APEX coaches hold advanced certifications in exercise physiology and biomechanics.</p>
+            </div>
+          </div>
+          <div class="join__card">
+            <span><i class="ri-vidicon-fill"></i></span>
+            <div class="join__card__content">
+              <h4>Advanced Bio-Diagnostic Gear</h4>
+              <p>Track your physiological output, VO2 max, and muscle recruitment in real-time.</p>
+            </div>
+          </div>
+          <div class="join__card">
+            <span><i class="ri-building-line"></i></span>
+            <div class="join__card__content">
+              <h4>Premium Athletic Facilities</h4>
+              <p>Fully equipped with specialized turf, competition rigs, recovery cold-plunges, and saunas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BMI Calculator Section -->
+    <section id="bmi" class="section__container">
+      <div class="bmi__container">
+        <div class="bmi__content">
+          <h2>CALCULATE YOUR <span>BMI</span></h2>
+          <p>
+            Body Mass Index (BMI) is a reliable indicator of body fatness for most people. Use this calculator to determine your BMI and get instant recommendations for the optimal APEX training path.
+          </p>
+          <div class="bmi__result" id="bmiResult"></div>
+        </div>
+        <div class="bmi__form-container">
+          <form class="bmi__form" id="bmiForm" onsubmit="calculateBMI(event)">
+            <div class="bmi__form-group">
+              <label for="height">Height (cm)</label>
+              <input type="number" id="height" required placeholder="e.g. 175" min="100" max="250" />
+            </div>
+            <div class="bmi__form-group">
+              <label for="weight">Weight (kg)</label>
+              <input type="number" id="weight" required placeholder="e.g. 70" min="30" max="300" />
+            </div>
+            <div class="bmi__btn-container">
+              <button type="submit" class="btn">Calculate My BMI</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Plans -->
+    <section id="pricing" class="section__container price__container">
+      <h2 class="section__header">SELECT YOUR <span>LEVEL</span></h2>
+      <p class="section__subheader">
+        Choose the package that aligns with your athletic aspirations and frequency.
+      </p>
+      <div class="price__grid">
+        <div class="price__card">
+          <div class="price__card__content">
+            <h4>Base Athlete</h4>
+            <h3>$29<span>/wk</span></h3>
+            <div class="price__features">
+              <p><i class="ri-checkbox-circle-line"></i> Access to diagnostic gym floor</p>
+              <p><i class="ri-checkbox-circle-line"></i> Standard athletic training templates</p>
+              <p><i class="ri-checkbox-circle-line"></i> 2 booked sessions/week</p>
+            </div>
+          </div>
+          <button class="btn price__btn" onclick="subscribePlan('Base Athlete')">Join Level</button>
+        </div>
+        <div class="price__card featured">
+          <div class="price__card__content">
+            <h4>Elite Athlete</h4>
+            <h3>$49<span>/wk</span></h3>
+            <div class="price__features">
+              <p><i class="ri-checkbox-circle-line"></i> Uncapped diagnostic floor access</p>
+              <p><i class="ri-checkbox-circle-line"></i> Customized macro & training plans</p>
+              <p><i class="ri-checkbox-circle-line"></i> 5 booked sessions/week</p>
+              <p><i class="ri-checkbox-circle-line"></i> Weekly BIOSYNC review session</p>
+            </div>
+          </div>
+          <button class="btn price__btn" onclick="subscribePlan('Elite Athlete')">Join Level</button>
+        </div>
+        <div class="price__card">
+          <div class="price__card__content">
+            <h4>Pro Championship</h4>
+            <h3>$89<span>/wk</span></h3>
+            <div class="price__features">
+              <p><i class="ri-checkbox-circle-line"></i> 1-on-1 private coach matching (2/wk)</p>
+              <p><i class="ri-checkbox-circle-line"></i> Uncapped diagnostic floor access</p>
+              <p><i class="ri-checkbox-circle-line"></i> Full biomechanical testing reports</p>
+              <p><i class="ri-checkbox-circle-line"></i> Cold plunge & recovery lab access</p>
+            </div>
+          </div>
+          <button class="btn price__btn" onclick="subscribePlan('Pro Championship')">Join Level</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Review / Testimonials -->
+    <section class="review">
+      <div class="section__container review__container">
+        <span><i class="ri-double-quotes-r"></i></span>
+        <div class="review__content">
+          <h2>MEMBER FEEDBACK</h2>
+          <p>
+            "The coaching staff at APEX Fit Lab redesigned my entire approach to movement. My recovery rates skyrocketed and my strength limits increased by 30% in just two months."
+          </p>
+          <div class="review__rating">
+            <span><i class="ri-star-fill"></i></span>
+            <span><i class="ri-star-fill"></i></span>
+            <span><i class="ri-star-fill"></i></span>
+            <span><i class="ri-star-fill"></i></span>
+            <span><i class="ri-star-fill"></i></span>
+          </div>
+          <div class="review__footer">
+            <div class="review__member">
+              <img src="assets/member.jpg" alt="Jane Cooper" />
+              <div class="review__member__details">
+                <h4>Jane Cooper</h4>
+                <p>Biomedical Engineer</p>
+              </div>
+            </div>
+            <div class="review__nav">
+              <span><i class="ri-arrow-left-line"></i></span>
+              <span><i class="ri-arrow-right-line"></i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="section__container footer__container">
+      <div class="footer__col">
+        <div class="footer__logo"><img src="assets/logo.png" alt="APEX Logo" /></div>
+        <p>
+          Take the first step towards your peak performance with our tailored diagnostic training schedules. Let's sweat, calculate, and conquer.
+        </p>
+        <div class="footer__socials">
+          <a href="#"><i class="ri-facebook-fill"></i></a>
+          <a href="#"><i class="ri-instagram-line"></i></a>
+          <a href="#"><i class="ri-twitter-fill"></i></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>APEX LAB</h4>
+        <a href="#">Diagnostic Testing</a>
+        <a href="#">Performance Coaching</a>
+        <a href="#">Recovery Protocols</a>
+        <a href="#">Corporate Sync</a>
+      </div>
+      <div class="footer__col">
+        <h4>RESOURCES</h4>
+        <a href="#">Scientific Blogs</a>
+        <a href="#">Lab Security</a>
+        <a href="#">Research Careers</a>
+      </div>
+      <div class="footer__col">
+        <h4>CONTACT</h4>
+        <a href="#">Contact Us</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+    </footer>
+    <div class="footer__bar">
+      Copyright © 2026 APEX FIT LAB. All rights reserved. Built with absolute premium performance.
+    </div>
+
+    <!-- JavaScript logic -->
+    <script>
+      // Navigation scroll helper
+      function scrollToElement(selector) {
+        document.querySelector(selector).scrollIntoView({ behavior: 'smooth' });
+      }
+
+      // Weekly Schedule Data
+      const scheduleData = {
+        mon: [
+          { time: "07:00 AM - 08:30 AM", title: "Hypertrophy & Lift", trainer: "Coach Marcus", booked: false },
+          { time: "10:00 AM - 11:30 AM", title: "Athletic Mobility", trainer: "Coach Sarah", booked: false },
+          { time: "05:30 PM - 07:00 PM", title: "Metabolic Fire HIIT", trainer: "Coach Alex", booked: false }
+        ],
+        tue: [
+          { time: "08:00 AM - 09:30 AM", title: "Core & Resiliency", trainer: "Coach Sarah", booked: false },
+          { time: "04:00 PM - 05:30 PM", title: "Olympic Weightlifting", trainer: "Coach Marcus", booked: false },
+          { time: "06:30 PM - 08:00 PM", title: "Cardio Conditioning", trainer: "Coach Alex", booked: false }
+        ],
+        wed: [
+          { time: "07:00 AM - 08:30 AM", title: "Hypertrophy & Lift", trainer: "Coach Marcus", booked: false },
+          { time: "09:30 AM - 11:00 AM", title: "VO2 Max Shred", trainer: "Coach Alex", booked: false },
+          { time: "05:30 PM - 07:00 PM", title: "Metabolic Fire HIIT", trainer: "Coach Sarah", booked: false }
+        ],
+        thu: [
+          { time: "08:00 AM - 09:30 AM", title: "Biomechanical Align", trainer: "Coach Sarah", booked: false },
+          { time: "04:30 PM - 06:00 PM", title: "Power & Explosiveness", trainer: "Coach Marcus", booked: false },
+          { time: "06:30 PM - 08:00 PM", title: "Cardio Conditioning", trainer: "Coach Alex", booked: false }
+        ],
+        fri: [
+          { time: "07:00 AM - 08:30 AM", title: "Hypertrophy & Lift", trainer: "Coach Marcus", booked: false },
+          { time: "10:00 AM - 11:30 AM", title: "Resilience Core", trainer: "Coach Sarah", booked: false },
+          { time: "05:30 PM - 07:00 PM", title: "Metabolic Fire HIIT", trainer: "Coach Alex", booked: false }
+        ],
+        sat: [
+          { time: "09:00 AM - 10:30 AM", title: "Olympic Weightlifting", trainer: "Coach Marcus", booked: false },
+          { time: "11:00 AM - 12:30 PM", title: "Full Body Sync Lab", trainer: "Coach Sarah", booked: false }
+        ],
+        sun: [
+          { time: "10:00 AM - 11:30 AM", title: "Active Recovery & Flow", trainer: "Coach Sarah", booked: false }
+        ]
+      };
+
+      let currentDay = 'mon';
+
+      // Load schedule
+      function renderSchedule() {
+        const grid = document.getElementById('scheduleGrid');
+        grid.innerHTML = '';
+        
+        const sessions = scheduleData[currentDay];
+        if (!sessions || sessions.length === 0) {
+          grid.innerHTML = '<p style="grid-column: span 3; text-align: center; color: var(--text-slate);">No sessions scheduled for today.</p>';
+          return;
+        }
+
+        sessions.forEach((session, index) => {
+          const card = document.createElement('div');
+          card.className = 'schedule-card';
+          card.innerHTML = `
+            <div class="schedule-time">${session.time}</div>
+            <div class="schedule-title">${session.title}</div>
+            <div class="schedule-trainer">${session.trainer}</div>
+            <button class="schedule-btn ${session.booked ? 'booked' : ''}" onclick="toggleBookSession('${currentDay}', ${index})">
+              ${session.booked ? 'Booked <i class="ri-check-line"></i>' : 'Book Session'}
+            </button>
+          `;
+          grid.appendChild(card);
+        });
+      }
+
+      // Filter schedule tabs
+      function filterSchedule(day, element) {
+        currentDay = day;
+        document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+        element.classList.add('active');
+        renderSchedule();
+      }
+
+      // Booking action
+      function toggleBookSession(day, index) {
+        const session = scheduleData[day][index];
+        session.booked = !session.booked;
+        renderSchedule();
+
+        if (session.booked) {
+          alert(`Successfully Booked: "${session.title}" with ${session.trainer} on ${day.toUpperCase()}! See you at the Lab.`);
+        }
+      }
+
+      // BMI Calculation
+      function calculateBMI(event) {
+        event.preventDefault();
+        const height = parseFloat(document.getElementById('height').value) / 100;
+        const weight = parseFloat(document.getElementById('weight').value);
+        
+        if (height > 0 && weight > 0) {
+          const bmi = (weight / (height * height)).toFixed(1);
+          let classification = '';
+          let recommendation = '';
+
+          if (bmi < 18.5) {
+            classification = 'Underweight';
+            recommendation = 'Mass & Biomechanics Program (Focused on strength building and hypertrophy)';
+          } else if (bmi >= 18.5 && bmi < 25) {
+            classification = 'Normal Weight';
+            recommendation = 'Functional Athleticism Program (Maintain dynamic mobility, speed and absolute power)';
+          } else if (bmi >= 25 && bmi < 30) {
+            classification = 'Overweight';
+            recommendation = 'Metabolic Conditioning Program (Focus on fat shredding and aerobic resilience)';
+          } else {
+            classification = 'Obese';
+            recommendation = 'Cardio & Metabolic Fire Program (Caloric burn and joint mobility protocols)';
+          }
+
+          const resultDiv = document.getElementById('bmiResult');
+          resultDiv.innerHTML = `
+            <p>Your BMI is <span>${bmi}</span> (${classification}).</p>
+            <p style="margin-top: 0.5rem; font-size: 0.95rem; color: var(--text-slate)">
+              Recommended Protocol: <strong style="color: var(--text-white)">${recommendation}</strong>.
+            </p>
+          `;
+          resultDiv.style.display = 'block';
+        }
+      }
+
+      // Subscribe Plan Alert
+      function subscribePlan(planName) {
+        alert(`Thank you for choosing the ${planName} level! Redirecting you to APEX Fit Lab onboarding diagnostics...`);
+      }
+
+      // Initial load
+      window.addEventListener('DOMContentLoaded', () => {
+        renderSchedule();
+      });
+    </script>
+  </body>
+</html>
