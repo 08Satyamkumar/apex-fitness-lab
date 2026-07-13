@@ -224,6 +224,23 @@ nav {
   width: 100%;
 }
 
+.nav__menu__btn {
+  display: none;
+  font-size: 1.8rem;
+  color: var(--text-white);
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 110;
+}
+
+.nav__menu__btn:hover {
+  color: var(--accent-volt);
+}
+
+.nav__links__btn {
+  display: none;
+}
+
 /* Header / Hero */
 .header__container {
   display: grid;
@@ -1036,6 +1053,7 @@ footer {
     text-align: center;
     gap: 3rem;
     padding-top: 4rem;
+    min-height: auto;
   }
   .header__actions {
     justify-content: center;
@@ -1089,17 +1107,61 @@ footer {
 
 @media (max-width: 768px) {
   nav {
-    flex-direction: column;
-    gap: 1.5rem;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
   }
+  
+  nav > .btn {
+    display: none; /* Hide desktop Join Lab button */
+  }
+
+  .nav__menu__btn {
+    display: block; /* Show hamburger button */
+  }
+
   .nav__links {
-    gap: 1.5rem;
-    flex-wrap: wrap;
-    justify-content: center;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background: rgba(7, 9, 14, 0.98);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border-left: 1px solid var(--border-color);
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 7rem 2rem 2rem 2rem;
+    gap: 2rem;
+    transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 100;
   }
+
+  .nav__links.open {
+    right: 0;
+  }
+
+  .nav__links__btn {
+    display: block;
+    width: 100%;
+  }
+
+  .nav__links__btn .btn {
+    width: 100%;
+  }
+
   .header__content h1 {
-    font-size: 3.5rem;
+    font-size: clamp(2.2rem, 8vw, 3.8rem);
+    line-height: 1.15;
   }
+  
+  .header__content h1 span {
+    padding-bottom: 4px;
+  }
+
   .explore__header {
     flex-direction: column;
     align-items: center;
@@ -1124,7 +1186,7 @@ footer {
 
 @media (max-width: 480px) {
   .header__content h1 {
-    font-size: 2.8rem;
+    font-size: clamp(1.8rem, 8vw, 2.6rem);
   }
   .explore__grid {
     grid-template-columns: 1fr;
@@ -1146,5 +1208,9 @@ footer {
   }
   .bmi__btn-container {
     grid-column: span 1;
+  }
+  .review__footer {
+    flex-direction: column;
+    gap: 1.5rem;
   }
 }

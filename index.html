@@ -27,8 +27,12 @@
         <li class="link"><a href="#schedule">Schedule</a></li>
         <li class="link"><a href="#bmi">BMI Calculator</a></li>
         <li class="link"><a href="#pricing">Pricing</a></li>
+        <li class="nav__links__btn"><button class="btn btn-outline" onclick="scrollToElement('#pricing')">Join Lab</button></li>
       </ul>
       <button class="btn btn-outline" onclick="scrollToElement('#pricing')">Join Lab</button>
+      <div class="nav__menu__btn" id="menuBtn">
+        <i class="ri-menu-line"></i>
+      </div>
     </nav>
 
     <!-- Header / Hero -->
@@ -314,6 +318,25 @@
       function scrollToElement(selector) {
         document.querySelector(selector).scrollIntoView({ behavior: 'smooth' });
       }
+
+      // Mobile Menu Toggle
+      const menuBtn = document.getElementById('menuBtn');
+      const navLinks = document.querySelector('.nav__links');
+      const menuBtnIcon = menuBtn.querySelector('i');
+
+      menuBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+        const isOpen = navLinks.classList.contains('open');
+        menuBtnIcon.setAttribute('class', isOpen ? 'ri-close-line' : 'ri-menu-line');
+      });
+
+      // Close menu when clicking a link
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+          menuBtnIcon.setAttribute('class', 'ri-menu-line');
+        });
+      });
 
       // Weekly Schedule Data
       const scheduleData = {
