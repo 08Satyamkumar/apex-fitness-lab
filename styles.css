@@ -1224,6 +1224,19 @@ footer {
     gap: 1.5rem;
   }
 
+  .explore__card {
+    text-align: center;
+  }
+
+  .explore__card span {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .explore__card a {
+    justify-content: center;
+  }
+
   .schedule-grid {
     grid-template-columns: 1fr;
   }
@@ -1255,11 +1268,31 @@ footer {
     max-height: 320px;
   }
 
+  .join__card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+  }
+
   .bmi__container {
     grid-template-columns: 1fr;
     padding: 2.5rem 1.25rem;
     gap: 2.5rem;
     border-radius: 16px;
+  }
+
+  .bmi__content {
+    text-align: center;
+  }
+
+  .bmi__form-group {
+    align-items: center;
+    text-align: center;
+  }
+
+  .bmi__form-group input {
+    text-align: center;
   }
 
   .price__grid {
@@ -1270,9 +1303,31 @@ footer {
     gap: 1.5rem;
   }
 
+  .price__card {
+    text-align: center;
+    align-items: center;
+  }
+
+  .price__card__content h3 {
+    justify-content: center;
+  }
+
+  .price__features p {
+    justify-content: center;
+  }
+
   .footer__container {
     grid-template-columns: 1fr;
     gap: 2.5rem;
+  }
+
+  .footer__col {
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer__socials {
+    justify-content: center;
   }
 }
 
