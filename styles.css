@@ -27,11 +27,15 @@
   scroll-behavior: smooth;
 }
 
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
 body {
   font-family: var(--font-body);
   background-color: var(--primary-bg);
   color: var(--text-white);
-  overflow-x: hidden;
   position: relative;
 }
 
@@ -238,6 +242,10 @@ nav {
 }
 
 .nav__links__btn {
+  display: none;
+}
+
+.nav__close__btn {
   display: none;
 }
 
@@ -1121,6 +1129,21 @@ footer {
     display: block; /* Show hamburger button */
   }
 
+  .nav__close__btn {
+    display: block;
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    font-size: 2rem;
+    color: var(--text-white);
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .nav__close__btn:hover {
+    color: var(--accent-volt);
+  }
+
   .nav__links {
     position: fixed;
     top: 0;
@@ -1134,10 +1157,10 @@ footer {
     flex-direction: column;
     align-items: flex-start;
     justify-content: flex-start;
-    padding: 7rem 2rem 2rem 2rem;
+    padding: 8rem 2.5rem 2.5rem 2.5rem;
     gap: 2rem;
     transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-    z-index: 100;
+    z-index: 1000;
   }
 
   .nav__links.open {
